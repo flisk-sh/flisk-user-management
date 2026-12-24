@@ -1,6 +1,12 @@
 {
     "name": "user-admin-app",
     "version": "1.0.0",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/flisk-sh/flisk-user-management.git",
+        "directory": "services/admin/user-admin-app"
+    },
     "type": "module",
     "scripts": {
         "dev": "vite",
