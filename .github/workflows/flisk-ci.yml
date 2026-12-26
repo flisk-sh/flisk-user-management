@@ -40,7 +40,7 @@ jobs:
             echo "== $dir"
             (
               cd "$dir"
-              bun install --ignore-scripts
+              bun install --frozen-lockfile --ignore-scripts
               bun run typecheck
               if ls src/*.test.* >/dev/null 2>&1; then bun run test; fi
             )
